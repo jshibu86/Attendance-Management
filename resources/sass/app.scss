@@ -1,0 +1,22 @@
+@import "~bootstrap/scss/bootstrap";
+
+body { color: #1f2937; background: #f4f6f8; }
+.sidebar { width: 260px; background: #17324d; flex: 0 0 260px; }
+.sidebar .nav-link { color: rgba(255,255,255,.78); border-radius: 6px; padding: .7rem .8rem; }
+.sidebar .nav-link:hover { background: rgba(255,255,255,.1); color: #fff; }
+.sidebar .nav-link.active { background: #2aa876; color: #fff; box-shadow: inset 3px 0 0 rgba(255,255,255,.75); }
+.sidebar .nav-link.active i { color: #fff; }
+.brand-mark, .login-logo { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 8px; background: #2aa876; color: #fff; font-weight: 800; }
+.auth-bg { min-height: 100vh; background: linear-gradient(135deg,#eef4f1,#f7f9fb); }
+.login-card { width: min(460px, 92vw); background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 24px 60px rgba(23,50,77,.14); }
+.login-logo { width: 64px; height: 64px; font-size: 1.3rem; }
+.panel { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1.15rem; box-shadow: 0 1px 2px rgba(16,24,40,.04); }
+.panel h2 { font-size: 1rem; margin-bottom: 1rem; }
+.metric { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; display: grid; gap: .2rem; min-height: 112px; }
+.metric i { font-size: 1.5rem; color: #2aa876; }
+.metric span { color: #667085; font-size: .86rem; }
+.metric strong { font-size: 1.8rem; }
+.calendar-grid { display: grid; grid-template-columns: repeat(7, minmax(80px, 1fr)); gap: .5rem; }
+.day-cell { border: 1px solid #e5e7eb; border-radius: 8px; padding: .75rem; min-height: 82px; display: flex; flex-direction: column; justify-content: space-between; }
+.status-present { background: #ecfdf3; } .status-late { background: #fff7e6; } .status-absent { background: #fef3f2; } .status-on_leave { background: #eef4ff; } .status-empty { background: #f8fafc; color: #98a2b3; }
+@media (max-width: 900px) { .sidebar { display: none; } .calendar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
